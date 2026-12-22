@@ -9,22 +9,22 @@
 		"format:php": "./vendor/bin/pint"
 	},
 	"devDependencies": {
-		"@tailwindcss/vite": "^4.1.11",
-		"@vitejs/plugin-react": "^5.0.0",
-		"autoprefixer": "^10.4.18",
-		"laravel-vite-plugin": "^2.0.0",
-		"prettier": "^3.2.5",
-		"tailwindcss": "^4.1.11",
-		"vite": "^7.1.11"
+		"@tailwindcss/vite": "^4.3.5",
+		"@vitejs/plugin-react": "^6.4.0",
+		"autoprefixer": "^10.7.1",
+		"laravel-vite-plugin": "^3.2.1",
+		"prettier": "^3.10.3",
+		"tailwindcss": "^4.3.5",
+		"vite": "^8.4.5"
 	},
 	"dependencies": {
-		"@heroicons/react": "^2.0.18",
-		"clsx": "^2.0.0",
-		"heroicons": "^2.1.1",
-		"jotai": "^2.12.5",
-		"react": "^19.1.0",
-		"react-dom": "^19.1.0",
-		"react-hotkeys-hook": "^5.1.0"
+		"@heroicons/react": "^2.2.0",
+		"clsx": "^2.1.1",
+		"heroicons": "^2.2.0",
+		"jotai": "^3.1.1",
+		"react": "^19.3.1",
+		"react-dom": "^19.3.1",
+		"react-hotkeys-hook": "^5.4.0"
 	},
 	"prettier": {
 		"semi": false,

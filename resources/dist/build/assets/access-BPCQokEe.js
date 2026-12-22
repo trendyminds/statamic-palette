@@ -1,0 +1,3 @@
+(function(){
+(()=>{if(!(`fetch`in window))return;let e=`/`;window.palette&&window.palette.baseUrl&&(e=`${window.palette.baseUrl}/`,e=e.replace(/\/+$/,`/`)),fetch(`${e}!/statamic-palette/access`).then(e=>{if(e.status===200)return e.json()}).then(e=>{if(!e)return;let{css:t,js:n}=e,r=document.createElement(`script`);r.src=n,r.defer=!0,document.body.appendChild(r);let i=document.createElement(`link`);i.rel=`stylesheet`,i.href=t,document.body.appendChild(i)})})();
+})()
